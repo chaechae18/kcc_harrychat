@@ -1,0 +1,4 @@
+vector_store/
+*.npy
+*.faiss
+.env
