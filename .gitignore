@@ -2,3 +2,5 @@ vector_store/
 *.npy
 *.faiss
 .env
+venv/
+.DS_Store
